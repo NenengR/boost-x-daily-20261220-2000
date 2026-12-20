@@ -35,8 +35,8 @@ try {
 }
 
 const posts = parsed.posts;
-if (!Array.isArray(posts) || posts.length < 1 || posts.length > 4) {
-  stop('expected between one and four post addresses');
+if (!Array.isArray(posts) || posts.length !== 4) {
+  stop('this entry hands in exactly four quote addresses');
 }
 
 const addressShape = /^https:\/\/(?:x|twitter)\.com\/([A-Za-z0-9_]+)\/status\/(\d+)$/;
